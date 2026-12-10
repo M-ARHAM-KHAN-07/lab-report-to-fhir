@@ -1,0 +1,114 @@
+{
+ "patient": {
+  "name": "Sofia Kowalski",
+  "dob": null,
+  "sex": "M",
+  "mrn": "MRN-300683"
+ },
+ "report": {
+  "lab": "Cedar Valley Pathology",
+  "collected": "05 Aug 2026",
+  "reported": "06 Aug 2026",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "Glucose, Fasting",
+   "value": "5.2",
+   "unit": "mmol/L",
+   "reference_range": "3.9-5.5",
+   "flag": null
+  },
+  {
+   "name": "Urea Nitrogen (BUN)",
+   "value": "11",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "Creatinine",
+   "value": "106",
+   "unit": "umol/L",
+   "reference_range": "53-115",
+   "flag": null
+  },
+  {
+   "name": "Sodium",
+   "value": "137",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": null
+  },
+  {
+   "name": "Potassium",
+   "value": "3.2",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": "L"
+  },
+  {
+   "name": "Chloride",
+   "value": "97",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": "L"
+  },
+  {
+   "name": "Carbon Dioxide, Total",
+   "value": "20",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "L"
+  },
+  {
+   "name": "Calcium",
+   "value": "2.50",
+   "unit": "mmol/L",
+   "reference_range": "2.15-2.57",
+   "flag": null
+  },
+  {
+   "name": "Cholesterol, Total",
+   "value": "6.05",
+   "unit": "mmol/L",
+   "reference_range": "<5.17",
+   "flag": "H"
+  },
+  {
+   "name": "HDL Cholesterol",
+   "value": "1.22",
+   "unit": "mmol/L",
+   "reference_range": ">1.03",
+   "flag": null
+  },
+  {
+   "name": "LDL Cholesterol (calc)",
+   "value": "2.43",
+   "unit": "mmol/L",
+   "reference_range": "<2.59",
+   "flag": null
+  },
+  {
+   "name": "Triglycerides",
+   "value": "2.05",
+   "unit": "mmol/L",
+   "reference_range": "<1.69",
+   "flag": "H"
+  },
+  {
+   "name": "Hemoglobin A1c",
+   "value": "4.8",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 26698,
+  "tokens": 2474,
+  "cached": false
+ }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "report-18",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "scan",
+  "patient": {
+    "name": "Maria Brennan",
+    "dob": "1998-12-31",
+    "sex": "F",
+    "mrn": "MRN-301054"
+  },
+  "collected": "2026-10-01",
+  "reported": "2026-10-02",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "A16274341",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "10.1",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "5.15",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "133",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "44.5",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "464",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "62",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "9",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "1.09",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "142",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "4.0",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "101",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "25",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "8.9",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 2,
+      "reason": "implausible"
+    }
+  ],
+  "file": "report-18.jpg"
+}

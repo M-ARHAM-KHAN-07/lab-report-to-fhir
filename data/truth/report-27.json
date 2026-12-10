@@ -1,0 +1,74 @@
+{
+  "id": "report-27",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "scan",
+  "patient": {
+    "name": "Grace Fischer",
+    "dob": "1953-01-22",
+    "sex": "F",
+    "mrn": "MRN-301531"
+  },
+  "collected": "2026-10-30",
+  "reported": "2026-10-31",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "A14280698",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "4.4",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "4.29",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "16.7",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "51.8",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "241",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "Hemoglobin A1c",
+      "key": "hba1c",
+      "value": "6.4",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-27.jpg"
+}

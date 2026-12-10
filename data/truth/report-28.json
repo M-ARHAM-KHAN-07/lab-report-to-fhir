@@ -1,0 +1,79 @@
+{
+  "id": "report-28",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "scan",
+  "patient": {
+    "name": "Mateo Sharma",
+    "dob": "1981-12-19",
+    "sex": "M",
+    "mrn": "MRN-301584"
+  },
+  "collected": "2026-10-02",
+  "reported": "2026-10-03",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "B60024878",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "WBC",
+      "key": "wbc",
+      "value": "4.3",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "RBC",
+      "key": "rbc",
+      "value": "5.63",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "HGB",
+      "key": "hemoglobin",
+      "value": "163",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "HCT",
+      "key": "hematocrit",
+      "value": "49.6",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "PLT",
+      "key": "platelets",
+      "value": "503",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "0.35",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": "L"
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 2,
+      "reason": "implausible"
+    }
+  ],
+  "file": "report-28.jpg"
+}

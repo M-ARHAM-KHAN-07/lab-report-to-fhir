@@ -1,0 +1,93 @@
+{
+ "patient": {
+  "name": "Noah Delgado",
+  "dob": "09 Jun 1968",
+  "sex": "F",
+  "mrn": "MRN-301478"
+ },
+ "report": {
+  "lab": "Cedar Valley Pathology",
+  "collected": "19 Aug 2026",
+  "reported": "20 Aug 2026",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "7.0",
+   "unit": "10^9/L",
+   "reference_range": "4.5-11.0",
+   "flag": null
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "4.65",
+   "unit": "10^12/L",
+   "reference_range": "4.50-5.90",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "192",
+   "unit": "g/L",
+   "reference_range": "135-175",
+   "flag": "H"
+  },
+  {
+   "name": "Hematocrit",
+   "value": "38.9",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": "L"
+  },
+  {
+   "name": "Platelet Count",
+   "value": "499",
+   "unit": "10^9/L",
+   "reference_range": "150-400",
+   "flag": "H"
+  },
+  {
+   "name": "Albumin",
+   "value": "54",
+   "unit": "g/L",
+   "reference_range": "35-50",
+   "flag": "H"
+  },
+  {
+   "name": "ALT (SGPT)",
+   "value": "78",
+   "unit": "U/L",
+   "reference_range": "7-56",
+   "flag": "H"
+  },
+  {
+   "name": "AST (SGOT)",
+   "value": "9",
+   "unit": "U/L",
+   "reference_range": "10-40",
+   "flag": "L"
+  },
+  {
+   "name": "Bilirubin, Total",
+   "value": "17",
+   "unit": "umol/L",
+   "reference_range": "2-21",
+   "flag": null
+  },
+  {
+   "name": "Magnesium",
+   "value": "2.1",
+   "unit": "mg/dL",
+   "reference_range": "1.7-2.2",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 28769,
+  "tokens": 2405,
+  "cached": false
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "patient": {
+  "name": "Maria Reyes",
+  "dob": "1980-06-14",
+  "sex": "F",
+  "mrn": "MRN-300471"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-04-08",
+  "reported": "2026-04-09",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "ALB",
+   "value": "4.1",
+   "unit": "g/dL",
+   "reference_range": "3.5-5.0",
+   "flag": null
+  },
+  {
+   "name": "ALT",
+   "value": "70",
+   "unit": "U/L",
+   "reference_range": "7-56",
+   "flag": "H"
+  },
+  {
+   "name": "AST",
+   "value": "28",
+   "unit": "U/L",
+   "reference_range": "10-40",
+   "flag": null
+  },
+  {
+   "name": "T BILI",
+   "value": "0.9",
+   "unit": "mg/dL",
+   "reference_range": "0.1-1.2",
+   "flag": null
+  },
+  {
+   "name": "HbA1c",
+   "value": "4.4",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": null
+  },
+  {
+   "name": "TSH",
+   "value": "4.83",
+   "unit": "uIU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": "H"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25143,
+  "tokens": 2312,
+  "cached": false
+ }
+}

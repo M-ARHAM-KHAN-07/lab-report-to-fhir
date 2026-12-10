@@ -1,0 +1,65 @@
+{
+ "patient": {
+  "name": "Mateo Haddad",
+  "dob": "10 Jun 1984",
+  "sex": "F",
+  "mrn": "MRN-301955"
+ },
+ "report": {
+  "lab": "Cedar Valley Pathology",
+  "collected": "27 Jul 2026",
+  "reported": "28 Jul 2026",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "8.5",
+   "unit": "10^9/L",
+   "reference_range": "4.5-11.0",
+   "flag": null
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "4.74",
+   "unit": "10^12/L",
+   "reference_range": "4.50-5.90",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "151",
+   "unit": "g/L",
+   "reference_range": "135-175",
+   "flag": null
+  },
+  {
+   "name": "Hematocrit",
+   "value": "43.6",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": null
+  },
+  {
+   "name": "Platelet Count",
+   "value": "471",
+   "unit": "10^9/L",
+   "reference_range": "150-400",
+   "flag": "H"
+  },
+  {
+   "name": "TSH",
+   "value": "<0.01",
+   "unit": "mIU/L",
+   "reference_range": "0.40-4.00",
+   "flag": "L"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25914,
+  "tokens": 2338,
+  "cached": false
+ }
+}

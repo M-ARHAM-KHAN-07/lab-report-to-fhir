@@ -1,0 +1,114 @@
+{
+ "patient": {
+  "name": "Mateo Hughes",
+  "dob": "1984-09-09",
+  "sex": "M",
+  "mrn": "MRN-301902"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-08-22",
+  "reported": "2026-08-23",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "WBC",
+   "value": "8.0",
+   "unit": "x10^3/uL",
+   "reference_range": "4.5-11.0",
+   "flag": null
+  },
+  {
+   "name": "RBC",
+   "value": "4.39",
+   "unit": "x10^6/uL",
+   "reference_range": "4.50-5.90",
+   "flag": "L"
+  },
+  {
+   "name": "HGB",
+   "value": "15.7",
+   "unit": "g/dL",
+   "reference_range": "13.5-17.5",
+   "flag": null
+  },
+  {
+   "name": "HCT",
+   "value": "43.1",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": null
+  },
+  {
+   "name": "PLT",
+   "value": "491",
+   "unit": "x10^3/uL",
+   "reference_range": "150-400",
+   "flag": "H"
+  },
+  {
+   "name": "GLU",
+   "value": "79",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": null
+  },
+  {
+   "name": "BUN",
+   "value": "26",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": "H"
+  },
+  {
+   "name": "CREAT",
+   "value": "1.51",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": "H"
+  },
+  {
+   "name": "NA",
+   "value": "139",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": null
+  },
+  {
+   "name": "K",
+   "value": "4.9",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "CL",
+   "value": "100",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": null
+  },
+  {
+   "name": "CO2",
+   "value": "24",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": null
+  },
+  {
+   "name": "CA",
+   "value": "8.1",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": "L"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 28050,
+  "tokens": 2480,
+  "cached": false
+ }
+}

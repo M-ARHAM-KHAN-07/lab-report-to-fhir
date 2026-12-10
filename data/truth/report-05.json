@@ -1,0 +1,65 @@
+{
+  "id": "report-05",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "clean",
+  "patient": {
+    "name": "James Haddad",
+    "dob": "1994-03-31",
+    "sex": "M",
+    "mrn": "MRN-300365"
+  },
+  "collected": "2026-10-31",
+  "reported": "2026-11-01",
+  "ordering": "Dr. Helen Park, MD",
+  "accession": "C58802897",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "5.95",
+      "unit": "mmol/L",
+      "range": "<5.17",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "1.01",
+      "unit": "mmol/L",
+      "range": ">1.03",
+      "flag": "L"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "2.74",
+      "unit": "mmol/L",
+      "range": "<2.59",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "1.75",
+      "unit": "mmol/L",
+      "range": "<1.69",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "<0.01",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": "L"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-05.png"
+}

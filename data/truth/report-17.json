@@ -1,0 +1,101 @@
+{
+  "id": "report-17",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "scan",
+  "patient": {
+    "name": "Chloe Rivera",
+    "dob": "2000-08-23",
+    "sex": "M",
+    "mrn": "MRN-301001"
+  },
+  "collected": "2026-03-12",
+  "reported": "2026-03-13",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "C80297512",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "3.4",
+      "unit": "mmol/L",
+      "range": "3.9-5.5",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "10",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "98",
+      "unit": "umol/L",
+      "range": "53-115",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "142",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "4.3",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "110",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "20",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "2.37",
+      "unit": "mmol/L",
+      "range": "2.15-2.57",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "2.78",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-17.jpg"
+}

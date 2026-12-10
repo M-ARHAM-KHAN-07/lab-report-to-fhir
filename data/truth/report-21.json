@@ -1,0 +1,101 @@
+{
+  "id": "report-21",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "clean",
+  "patient": {
+    "name": "Sofia Rivera",
+    "dob": "1958-10-08",
+    "sex": "M",
+    "mrn": "MRN-301213"
+  },
+  "collected": "2026-10-28",
+  "reported": "2026-10-29",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "A84377153",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "10.3",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "5.04",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "14.8",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "40.1",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "232",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Albumin",
+      "key": "albumin",
+      "value": "3.9",
+      "unit": "g/dL",
+      "range": "3.5-5.0",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT (SGPT)",
+      "key": "alt",
+      "value": "70",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST (SGOT)",
+      "key": "ast",
+      "value": "47",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Bilirubin, Total",
+      "key": "bilirubin",
+      "value": "1.0",
+      "unit": "mg/dL",
+      "range": "0.1-1.2",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-21.png"
+}

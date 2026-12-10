@@ -1,0 +1,74 @@
+{
+  "id": "report-01",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "clean",
+  "patient": {
+    "name": "Grace Fischer",
+    "dob": "1977-01-19",
+    "sex": "F",
+    "mrn": "MRN-300153"
+  },
+  "collected": "2026-10-30",
+  "reported": "2026-10-31",
+  "ordering": "Dr. Helen Park, MD",
+  "accession": "B87457446",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "WBC",
+      "key": "wbc",
+      "value": "5.5",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "RBC",
+      "key": "rbc",
+      "value": "4.68",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "HGB",
+      "key": "hemoglobin",
+      "value": "14.1",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "HCT",
+      "key": "hematocrit",
+      "value": "39.1",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "PLT",
+      "key": "platelets",
+      "value": "200",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "HbA1c",
+      "key": "hba1c",
+      "value": "6.1",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-01.png"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "report-39",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "fax",
+  "patient": {
+    "name": "Grace Rivera",
+    "dob": "1981-11-24",
+    "sex": "F",
+    "mrn": "MRN-302167"
+  },
+  "collected": "2026-08-16",
+  "reported": "2026-08-17",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "A25445601",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "3.9",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "6.48",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "16.1",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "44.3",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "297",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "105",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "18",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "0.81",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "140",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "4.4",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "109",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "31",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "9.1",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "4.79",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-39.jpg"
+}

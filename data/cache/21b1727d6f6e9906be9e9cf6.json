@@ -1,0 +1,86 @@
+{
+ "patient": {
+  "name": "Aisha Thompson",
+  "dob": "1997-04-10",
+  "sex": "M",
+  "mrn": "MRN-301266"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-04-23",
+  "reported": "2026-04-24",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "GLU",
+   "value": "80",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": null
+  },
+  {
+   "name": "BUN",
+   "value": "6",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": "L"
+  },
+  {
+   "name": "CREAT",
+   "value": "0.55",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": "L"
+  },
+  {
+   "name": "NA",
+   "value": "147",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": "H"
+  },
+  {
+   "name": "K",
+   "value": "4.9",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "CL",
+   "value": "110",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": "H"
+  },
+  {
+   "name": "CO2",
+   "value": "31",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "H"
+  },
+  {
+   "name": "CA",
+   "value": "9.0",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": null
+  },
+  {
+   "name": "HbA1c",
+   "value": "5.8",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": "H"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 26981,
+  "tokens": 2371,
+  "cached": false
+ }
+}

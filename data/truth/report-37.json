@@ -1,0 +1,101 @@
+{
+  "id": "report-37",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "scan",
+  "patient": {
+    "name": "Daniel Fischer",
+    "dob": "1983-11-11",
+    "sex": "M",
+    "mrn": "MRN-302061"
+  },
+  "collected": "2026-10-28",
+  "reported": "2026-10-29",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "B13137377",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "GLU",
+      "key": "glucose",
+      "value": "92",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "BUN",
+      "key": "bun",
+      "value": "26",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CREAT",
+      "key": "creatinine",
+      "value": "1.05",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "NA",
+      "key": "sodium",
+      "value": "139",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "K",
+      "key": "potassium",
+      "value": "4.2",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CL",
+      "key": "chloride",
+      "value": "105",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CO2",
+      "key": "co2",
+      "value": "24",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CA",
+      "key": "calcium",
+      "value": "10.7",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "2.21",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-37.jpg"
+}

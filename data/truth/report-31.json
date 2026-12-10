@@ -1,0 +1,133 @@
+{
+  "id": "report-31",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "clean",
+  "patient": {
+    "name": "Leila Fischer",
+    "dob": null,
+    "sex": "M",
+    "mrn": "MRN-301743"
+  },
+  "collected": "2026-09-01",
+  "reported": "2026-09-02",
+  "ordering": "Dr. Helen Park, MD",
+  "accession": "B66513753",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "GLU",
+      "key": "glucose",
+      "value": "77",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "BUN",
+      "key": "bun",
+      "value": "16",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CREAT",
+      "key": "creatinine",
+      "value": "1.10",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "NA",
+      "key": "sodium",
+      "value": "139",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "K",
+      "key": "potassium",
+      "value": "5.4",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CL",
+      "key": "chloride",
+      "value": "99",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CO2",
+      "key": "co2",
+      "value": "32",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CA",
+      "key": "calcium",
+      "value": "10.4",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "CHOL",
+      "key": "cholesterol",
+      "value": "227",
+      "unit": "mg/dL",
+      "range": "<200",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL-C",
+      "key": "hdl",
+      "value": "88",
+      "unit": "mg/dL",
+      "range": ">40",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL-C",
+      "key": "ldl",
+      "value": "95",
+      "unit": "mg/dL",
+      "range": "<100",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "TRIG",
+      "key": "triglycerides",
+      "value": "156",
+      "unit": "mg/dL",
+      "range": "<150",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [
+    {
+      "row": null,
+      "reason": "missing_dob"
+    }
+  ],
+  "file": "report-31.png"
+}

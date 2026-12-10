@@ -1,0 +1,86 @@
+{
+ "patient": {
+  "name": "Chloe Rivera",
+  "dob": "23 Aug 2000",
+  "sex": "M",
+  "mrn": "MRN-301001"
+ },
+ "report": {
+  "lab": "Cedar Valley Pathology",
+  "collected": "12 Mar 2026",
+  "reported": "13 Mar 2026",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "Glucose, Fasting",
+   "value": "3.4",
+   "unit": "mmol/L",
+   "reference_range": "3.9-5.5",
+   "flag": "L"
+  },
+  {
+   "name": "Urea Nitrogen (BUN)",
+   "value": "10",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "Creatinine",
+   "value": "98",
+   "unit": "umol/L",
+   "reference_range": "53-115",
+   "flag": null
+  },
+  {
+   "name": "Sodium",
+   "value": "142",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": null
+  },
+  {
+   "name": "Potassium",
+   "value": "4.3",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "Chloride",
+   "value": "110",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": "H"
+  },
+  {
+   "name": "Carbon Dioxide, Total",
+   "value": "20",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "L"
+  },
+  {
+   "name": "Calcium",
+   "value": "2.37",
+   "unit": "mmol/L",
+   "reference_range": "2.15-2.57",
+   "flag": null
+  },
+  {
+   "name": "TSH",
+   "value": "2.78",
+   "unit": "mIU/L",
+   "reference_range": "0.40-4.00",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 28635,
+  "tokens": 2386,
+  "cached": false
+ }
+}

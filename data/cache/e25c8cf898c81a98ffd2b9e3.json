@@ -1,0 +1,58 @@
+{
+ "patient": {
+  "name": "James Haddad",
+  "dob": "31 Mar 1994",
+  "sex": "M",
+  "mrn": "MRN-300365"
+ },
+ "report": {
+  "lab": "Cedar Valley Pathology",
+  "collected": "31 Oct 2026",
+  "reported": "01 Nov 2026",
+  "ordering": "Dr. Helen Park, MD"
+ },
+ "results": [
+  {
+   "name": "Cholesterol, Total",
+   "value": "5.95",
+   "unit": "mmol/L",
+   "reference_range": "<5.17",
+   "flag": "H"
+  },
+  {
+   "name": "HDL Cholesterol",
+   "value": "1.01",
+   "unit": "mmol/L",
+   "reference_range": ">1.03",
+   "flag": "L"
+  },
+  {
+   "name": "LDL Cholesterol (calc)",
+   "value": "2.74",
+   "unit": "mmol/L",
+   "reference_range": "<2.59",
+   "flag": "H"
+  },
+  {
+   "name": "Triglycerides",
+   "value": "1.75",
+   "unit": "mmol/L",
+   "reference_range": "<1.69",
+   "flag": "H"
+  },
+  {
+   "name": "TSH",
+   "value": "<0.01",
+   "unit": "mIU/L",
+   "reference_range": "0.40-4.00",
+   "flag": "L"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 27144,
+  "tokens": 2300,
+  "cached": false
+ }
+}

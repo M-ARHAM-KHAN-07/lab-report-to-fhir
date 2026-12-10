@@ -1,0 +1,137 @@
+{
+  "id": "report-19",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "fax",
+  "patient": {
+    "name": "Grace Sharma",
+    "dob": "1965-10-15",
+    "sex": "M",
+    "mrn": "MRN-301107"
+  },
+  "collected": "2026-03-21",
+  "reported": "2026-03-22",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "B58258464",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "GLU",
+      "key": "glucose",
+      "value": "68",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "BUN",
+      "key": "bun",
+      "value": "25",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CREAT",
+      "key": "creatinine",
+      "value": "1.05",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "NA",
+      "key": "sodium",
+      "value": "148",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "K",
+      "key": "potassium",
+      "value": "4.3",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CL",
+      "key": "chloride",
+      "value": "96",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CO2",
+      "key": "co2",
+      "value": "32",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CA",
+      "key": "calcium",
+      "value": "8.8",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALB",
+      "key": "albumin",
+      "value": "4.6",
+      "unit": "g/dL",
+      "range": "3.5-5.0",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT",
+      "key": "alt",
+      "value": "30",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST",
+      "key": "ast",
+      "value": "44",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "T BILI",
+      "key": "bilirubin",
+      "value": "0.4",
+      "unit": "mg/dL",
+      "range": "0.1-1.2",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "1.17",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-19.jpg"
+}

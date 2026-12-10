@@ -1,0 +1,65 @@
+{
+  "id": "report-12",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "scan",
+  "patient": {
+    "name": "Chloe Sharma",
+    "dob": "1986-09-18",
+    "sex": "M",
+    "mrn": "MRN-300736"
+  },
+  "collected": "2026-07-11",
+  "reported": "2026-07-12",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "A24063279",
+  "results": [
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Albumin",
+      "key": "albumin",
+      "value": "3.3",
+      "unit": "g/dL",
+      "range": "3.5-5.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT (SGPT)",
+      "key": "alt",
+      "value": "69",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST (SGOT)",
+      "key": "ast",
+      "value": "22",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Bilirubin, Total",
+      "key": "bilirubin",
+      "value": "0.5",
+      "unit": "mg/dL",
+      "range": "0.1-1.2",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "1.09",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-12.jpg"
+}

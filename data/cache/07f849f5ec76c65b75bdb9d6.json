@@ -1,0 +1,86 @@
+{
+ "patient": {
+  "name": "Grace Okafor",
+  "dob": "1994-05-12",
+  "sex": "F",
+  "mrn": "MRN-300630"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-06-17",
+  "reported": "2026-06-18",
+  "ordering": "Dr. Helen Park, MD"
+ },
+ "results": [
+  {
+   "name": "GLU",
+   "value": "63",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": "L"
+  },
+  {
+   "name": "BUN",
+   "value": "23",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": "H"
+  },
+  {
+   "name": "CREAT",
+   "value": "0.98",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": null
+  },
+  {
+   "name": "NA",
+   "value": "148",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": "H"
+  },
+  {
+   "name": "K",
+   "value": "4.7",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "CL",
+   "value": "96",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": "L"
+  },
+  {
+   "name": "CO2",
+   "value": "30",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "H"
+  },
+  {
+   "name": "CA",
+   "value": "9.5",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": null
+  },
+  {
+   "name": "HbA1c",
+   "value": "5.1",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 24566,
+  "tokens": 2371,
+  "cached": false
+ }
+}

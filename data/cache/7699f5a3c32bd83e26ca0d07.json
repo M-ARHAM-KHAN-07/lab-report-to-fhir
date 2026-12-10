@@ -1,0 +1,121 @@
+{
+ "patient": {
+  "name": "Grace Rivera",
+  "dob": "11/24/1981",
+  "sex": "F",
+  "mrn": "MRN-302167"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "08/16/2026",
+  "reported": "08/17/2026",
+  "ordering": "Dr. Ana Ruiz, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "3.9",
+   "unit": "x10^3/uL",
+   "reference_range": "4.5-11.0",
+   "flag": "L"
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "6.48",
+   "unit": "x10^6/uL",
+   "reference_range": "4.50-5.90",
+   "flag": "H"
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "16.1",
+   "unit": "g/dL",
+   "reference_range": "13.5-17.5",
+   "flag": null
+  },
+  {
+   "name": "Hematocrit",
+   "value": "44.3",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": null
+  },
+  {
+   "name": "Platelet Count",
+   "value": "297",
+   "unit": "x10^3/uL",
+   "reference_range": "150-400",
+   "flag": null
+  },
+  {
+   "name": "Glucose, Fasting",
+   "value": "105",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": "H"
+  },
+  {
+   "name": "Urea Nitrogen (BUN)",
+   "value": "18",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "Creatinine",
+   "value": "0.81",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": null
+  },
+  {
+   "name": "Sodium",
+   "value": "140",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": null
+  },
+  {
+   "name": "Potassium",
+   "value": "4.4",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "Chloride",
+   "value": "109",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": "H"
+  },
+  {
+   "name": "Carbon Dioxide, Total",
+   "value": "31",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "H"
+  },
+  {
+   "name": "Calcium",
+   "value": "9.1",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": null
+  },
+  {
+   "name": "TSH",
+   "value": "4.79",
+   "unit": "uIU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": "H"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25864,
+  "tokens": 2528,
+  "cached": false
+ }
+}

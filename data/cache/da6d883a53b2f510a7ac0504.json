@@ -1,0 +1,58 @@
+{
+ "patient": {
+  "name": "Daniel Kowalski",
+  "dob": "1972-05-24",
+  "sex": "F",
+  "mrn": "MRN-300789"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-03-12",
+  "reported": "2026-03-13",
+  "ordering": "Dr. Helen Park, MD"
+ },
+ "results": [
+  {
+   "name": "ALB",
+   "value": "4.3",
+   "unit": "g/dL",
+   "reference_range": "3.5-5.0",
+   "flag": null
+  },
+  {
+   "name": "ALT",
+   "value": "31",
+   "unit": "U/L",
+   "reference_range": "7-56",
+   "flag": null
+  },
+  {
+   "name": "AST",
+   "value": "45",
+   "unit": "U/L",
+   "reference_range": "10-40",
+   "flag": null
+  },
+  {
+   "name": "T BILI",
+   "value": "0.4",
+   "unit": "mg/dL",
+   "reference_range": "0.1-1.2",
+   "flag": null
+  },
+  {
+   "name": "TSH",
+   "value": "1.53",
+   "unit": "uIU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25568,
+  "tokens": 2293,
+  "cached": false
+ }
+}

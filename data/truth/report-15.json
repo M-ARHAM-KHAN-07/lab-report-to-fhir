@@ -1,0 +1,110 @@
+{
+  "id": "report-15",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "clean",
+  "patient": {
+    "name": "Sofia Larsen",
+    "dob": "1949-08-27",
+    "sex": "F",
+    "mrn": "MRN-300895"
+  },
+  "collected": "2026-09-05",
+  "reported": "2026-09-06",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "A77906507",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "8.0",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "5.73",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "18.1",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "54.7",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "321",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "245",
+      "unit": "mg/dL",
+      "range": "<200",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "65",
+      "unit": "mg/dL",
+      "range": ">40",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "115",
+      "unit": "mg/dL",
+      "range": "<100",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "113",
+      "unit": "mg/dL",
+      "range": "<150",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "<0.01",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": "L"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-15.png"
+}

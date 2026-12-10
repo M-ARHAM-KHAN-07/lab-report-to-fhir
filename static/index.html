@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Report to FHIR</title>
+<style>
+  :root {
+    --ink: #1b2238; --muted: #5d6680; --line: #e3e6ee; --bg: #f5f6fa; --card: #fff;
+    --brand: #23305e; --accent: #0f9d76; --accent-bg: #e3f6ef; --warn: #b7791f; --warn-bg: #fff6e0;
+    --bad: #c2410c; --ok: #0f9d76; --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: var(--brand); color: #fff; padding: 14px 24px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: .2px; }
+  header h1 span { color: #8fe3c6; }
+  header .sub { color: #c4cae0; font-size: 13px; }
+  header .spacer { flex: 1; }
+  header select, header label.btn { font: inherit; border-radius: 8px; border: 1px solid #44508a; background: #2d3b70; color: #fff; padding: 7px 10px; }
+  header label.btn { cursor: pointer; }
+  header label.btn:hover { background: #36468a; }
+  main { display: grid; grid-template-columns: minmax(360px, 44%) 1fr; gap: 18px; padding: 18px 24px; align-items: start; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .viewer { position: sticky; top: 12px; }
+  .viewer .bar { display: flex; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  .viewer .imgwrap { max-height: calc(100vh - 140px); overflow: auto; background: #e9ebf2; }
+  .viewer img { width: 100%; display: block; }
+  .chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #eef0f6; color: var(--muted); }
+  .chip.clean { background: var(--accent-bg); color: var(--ok); }
+  .chip.scan { background: #e8eefc; color: #3451a3; }
+  .chip.fax { background: #f1e9fb; color: #6b3fa0; }
+  .chip.review { background: var(--warn-bg); color: var(--warn); }
+  .chip.ok { background: var(--accent-bg); color: var(--ok); }
+  .chip.confirmed { background: #e8eefc; color: #3451a3; }
+  .tabs { display: flex; gap: 4px; padding: 8px 10px 0; border-bottom: 1px solid var(--line); }
+  .tabs button { font: inherit; border: 0; background: none; padding: 8px 14px; border-radius: 8px 8px 0 0; cursor: pointer; color: var(--muted); font-weight: 600; }
+  .tabs button.on { color: var(--brand); box-shadow: inset 0 -2px 0 var(--brand); }
+  .tab { padding: 16px 18px; }
+  .summary { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+  .stat { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; min-width: 92px; }
+  .stat b { display: block; font-size: 20px; line-height: 1.2; }
+  .stat small { color: var(--muted); }
+  .stat.warn b { color: var(--warn); } .stat.good b { color: var(--ok); }
+  .status-line { margin-left: auto; font-weight: 600; }
+  .status-line.final { color: var(--ok); } .status-line.prelim { color: var(--warn); }
+  .patient { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 14px; }
+  .patient label { font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); display: block; }
+  .patient input { width: 100%; font: inherit; border: 1px solid transparent; border-radius: 6px; padding: 2px 6px; margin-left: -6px; background: none; }
+  .patient input:hover, .patient input:focus { border-color: var(--line); background: #fafbfd; outline: none; }
+  .issues { margin: -6px 0 14px; padding: 0; list-style: none; }
+  .issues li { background: var(--warn-bg); color: #7a5312; border-radius: 8px; padding: 6px 10px; margin-top: 6px; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); font-weight: 600; padding: 6px 6px; border-bottom: 1px solid var(--line); }
+  td { padding: 6px 6px; border-bottom: 1px solid #f0f1f5; vertical-align: top; }
+  td.code { font-family: var(--mono); font-size: 12px; color: var(--brand); white-space: nowrap; }
+  td .muted { color: var(--muted); font-size: 12px; }
+  tr.review td { background: #fffbef; }
+  tr.review + tr.issue-row td { background: #fffbef; }
+  tr.confirmed td { background: #f4f7ff; }
+  tr.issue-row td { padding-top: 0; border-bottom: 1px solid #f3e2b8; }
+  .issue-text { color: #8a5a10; font-size: 12.5px; }
+  td input { width: 100%; min-width: 46px; font: inherit; border: 1px solid #e6d7ad; border-radius: 6px; padding: 2px 5px; background: #fff; }
+  .flag-H { color: var(--bad); font-weight: 700; } .flag-L { color: #2563eb; font-weight: 700; }
+  .actions { display: flex; gap: 10px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
+  button.primary, button.secondary { font: inherit; font-weight: 600; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+  button.primary { background: var(--accent); color: #fff; border: 0; }
+  button.primary:hover { background: #0c8664; }
+  button.secondary { background: #fff; border: 1px solid var(--line); color: var(--brand); }
+  pre { margin: 0; background: #0f1530; color: #d6ddf5; border-radius: 10px; padding: 14px; font: 12px/1.55 var(--mono); max-height: 62vh; overflow: auto; }
+  pre .k { color: #8fe3c6; } pre .s { color: #ffd38a; } pre .n { color: #9ec5ff; }
+  .eval h3 { margin: 18px 0 8px; font-size: 14px; }
+  .eval .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .note { color: var(--muted); font-size: 12.5px; margin-top: 10px; }
+  .loading { padding: 40px; text-align: center; color: var(--muted); }
+  .err { background: #fdecea; color: #a12a12; border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+  .demo { background: #fff6e0; color: #7a5312; font-size: 12.5px; padding: 6px 24px; border-bottom: 1px solid #f1dfae; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } .viewer { position: static; } .patient, .eval .grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lab Report <span>→</span> FHIR</h1>
+  <div class="sub">Vision LLM transcribes · rules check · a person reviews · FHIR R4 out</div>
+  <div class="spacer"></div>
+  <select id="sample" aria-label="Sample report"></select>
+  <label class="btn">Upload image / PDF<input type="file" id="upload" accept=".png,.jpg,.jpeg,.webp,.pdf" hidden></label>
+</header>
+<div class="demo" id="demoNote" hidden>Public demo: all sample reports are synthetic. Do not upload real patient documents.</div>
+<main>
+  <section class="panel viewer">
+    <div class="bar"><span id="imgTitle">No report loaded</span><span id="imgChip"></span></div>
+    <div class="imgwrap"><img id="img" alt="Lab report image"></div>
+  </section>
+  <section class="panel">
+    <div class="tabs">
+      <button data-tab="review" class="on">Review</button>
+      <button data-tab="fhir">FHIR Bundle</button>
+      <button data-tab="eval">Evaluation</button>
+    </div>
+    <div class="tab" id="tab-review"><div class="loading">Pick a sample report or upload one.</div></div>
+    <div class="tab" id="tab-fhir" hidden></div>
+    <div class="tab eval" id="tab-eval" hidden></div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const params = new URLSearchParams(location.search);
+let state = null;           // last API response
+let transcription = null;   // editable copy
+let confirmed = new Set();
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
+  return r.json();
+}
+
+function showTab(name) {
+  document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
+  ["review", "fhir", "eval"].forEach((t) => ($("tab-" + t).hidden = t !== name));
+  if (name === "eval") renderEval();
+}
+document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => showTab(b.dataset.tab)));
+
+async function init() {
+  const health = await api("/health");
+  $("demoNote").hidden = !health.demo;
+  const samples = await api("/samples");
+  const label = { clean: "clean", scan: "scanned", fax: "faxed" };
+  $("sample").innerHTML = '<option value="">Sample reports…</option>' + samples.map((s) =>
+    `<option value="${s.id}">${s.id.replace("report-", "#")} · ${esc(s.lab)} · ${label[s.condition]}${s.planted.length ? " · has a problem" : ""}</option>`).join("");
+  $("sample").onchange = () => $("sample").value && loadSample($("sample").value);
+  $("upload").onchange = () => $("upload").files[0] && upload($("upload").files[0]);
+  const first = params.get("sample") || "report-06";
+  $("sample").value = first;
+  await loadSample(first);
+  if (params.get("tab")) showTab(params.get("tab"));
+}
+
+function setImage(src, title, chip) {
+  $("img").src = src;
+  $("imgTitle").textContent = title;
+  $("imgChip").innerHTML = chip;
+}
+
+async function loadSample(id) {
+  const s = [...$("sample").options].find((o) => o.value === id);
+  $("tab-review").innerHTML = '<div class="loading">Reading the report…</div>';
+  try {
+    const res = await api(`/extract/sample/${id}`, { method: "POST" });
+    setImage(`/samples/${id}/image`, `${id} · ${res.source.lab}`, `<span class="chip ${res.source.condition}">${res.source.condition}</span>`);
+    accept(res);
+  } catch (e) { $("tab-review").innerHTML = `<div class="err">${esc(e.message)}</div>`; }
+}
+
+async function upload(file) {
+  $("tab-review").innerHTML = '<div class="loading">Reading the report… (a few seconds)</div>';
+  if (file.type.startsWith("image/")) setImage(URL.createObjectURL(file), file.name, '<span class="chip">upload</span>');
+  else setImage("", file.name + " (PDF)", '<span class="chip">upload</span>');
+  const fd = new FormData(); fd.append("file", file);
+  try { accept(await api("/extract", { method: "POST", body: fd })); }
+  catch (e) { $("tab-review").innerHTML = `<div class="err">${esc(e.message)}</div>`; }
+  $("upload").value = "";
+}
+
+function accept(res) {
+  state = res;
+  transcription = JSON.parse(JSON.stringify(res.transcription));
+  confirmed = new Set();
+  render();
+}
+
+async function recheck() {
+  readEdits();
+  const res = await api("/review", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ transcription, confirmed: [...confirmed] }) });
+  state = { ...state, ...res };
+  render();
+}
+
+function readEdits() {
+  document.querySelectorAll("[data-edit]").forEach((el) => {
+    const [part, idx, key] = el.dataset.edit.split(".");
+    if (part === "row") transcription.results[+idx][key] = el.value.trim() || null;
+    else (transcription[part] ||= {})[key] = el.value.trim() || null;
+  });
+}
+
+function fmtRange(r) {
+  const cr = r.canonical_range;
+  if (!r.converted || !cr) return esc(r.printed.reference_range || "");
+  const t = cr[0] == null ? `<${cr[1]}` : cr[1] == null ? `>${cr[0]}` : `${cr[0]}-${cr[1]}`;
+  return `${t}<div class="muted">printed ${esc(r.printed.reference_range)}</div>`;
+}
+
+function fmtVal(r) {
+  if (r.canonical_value == null || !r.converted) return esc(r.printed.value);  // keep printed precision ("14.0")
+  const v = `${r.comparator || ""}${r.canonical_value}`;
+  return r.converted ? `${v}<div class="muted">printed ${esc(r.printed.value)} ${esc(r.printed.unit)}</div>` : v;
+}
+
+function render() {
+  const c = state.checked, s = c.summary, m = state.transcription.metrics || {};
+  const p = transcription.patient || {}, rep = transcription.report || {};
+  const field = (part, key, label) => `<div><label>${label}</label><input data-edit="${part}.0.${key}" value="${esc((part === "patient" ? p : rep)[key])}"></div>`;
+  let html = `
+  <div class="summary">
+    <div class="stat"><b>${s.rows}</b><small>results</small></div>
+    <div class="stat good"><b>${s.ok}</b><small>passed checks</small></div>
+    <div class="stat warn"><b>${s.review}</b><small>need review</small></div>
+    ${s.confirmed ? `<div class="stat"><b>${s.confirmed}</b><small>confirmed</small></div>` : ""}
+    <div class="status-line ${s.ready ? "final" : "prelim"}">${s.ready ? "✓ Ready: exports as final" : "Pending review: exports as preliminary"}</div>
+  </div>
+  <div class="patient">
+    ${field("patient", "name", "Patient")}${field("patient", "dob", "Date of birth")}${field("patient", "mrn", "MRN")}${field("report", "collected", "Collected")}
+  </div>
+  ${c.report_issues.length ? `<ul class="issues">${c.report_issues.map((i) => `<li>⚠ ${esc(i.message)}</li>`).join("")}</ul>` : ""}
+  <table>
+    <thead><tr><th>Test (as printed)</th><th>LOINC</th><th>Value</th><th>Unit</th><th>Reference</th><th>Flag</th><th></th></tr></thead>
+    <tbody>`;
+  for (const r of c.rows) {
+    const i = r.index, pr = transcription.results[i];
+    if (r.status === "review") {
+      const inp = (k) => `<input data-edit="row.${i}.${k}" value="${esc(pr[k])}">`;
+      html += `<tr class="review"><td>${inp("name")}</td><td class="code">${r.loinc || "—"}</td><td>${inp("value")}</td><td>${inp("unit")}</td><td>${inp("reference_range")}</td><td>${inp("flag")}</td>
+        <td><span class="chip review">review</span></td></tr>
+        <tr class="issue-row"><td colspan="6" class="issue-text">${r.issues.map((x) => "⚠ " + esc(x.message)).join("<br>")}</td>
+        <td><label style="white-space:nowrap;font-size:12px"><input type="checkbox" data-confirm="${i}" style="width:auto"> confirm</label></td></tr>`;
+    } else {
+      html += `<tr class="${r.status}"><td>${esc(r.printed.name)}</td>
+        <td class="code" title="${esc(r.display || "")}">${r.loinc || "—"}</td><td>${fmtVal(r)}</td><td>${esc(r.canonical_unit || r.unit || "")}</td>
+        <td>${fmtRange(r)}</td><td class="flag-${r.flag}">${r.flag || ""}</td>
+        <td><span class="chip ${r.status}">${r.status === "ok" ? "✓" : "confirmed"}</span></td></tr>`;
+    }
+  }
+  html += `</tbody></table>
+  <div class="actions">
+    <button class="primary" id="recheck">Re-check edits &amp; confirmations</button>
+    <button class="secondary" id="toFhir">View FHIR Bundle →</button>
+    <span class="note">${m.model ? `${esc(m.model)} · ${m.tokens.toLocaleString()} tokens${m.cached ? " · cached" : ""}` : ""}</span>
+  </div>
+  <p class="note">Hover a LOINC code for its full name. Values are shown in the canonical unit used in the FHIR output. The model only transcribes; LOINC codes, unit conversion, flags and review decisions come from deterministic checks.</p>`;
+  $("tab-review").innerHTML = html;
+  document.querySelectorAll("[data-confirm]").forEach((cb) => (cb.onchange = () => cb.checked ? confirmed.add(+cb.dataset.confirm) : confirmed.delete(+cb.dataset.confirm)));
+  $("recheck").onclick = recheck;
+  $("toFhir").onclick = () => showTab("fhir");
+  renderFhir();
+}
+
+function highlight(json) {
+  return esc(json).replace(/(&quot;[^&]*?&quot;)(\s*:)?|\b(-?\d+(?:\.\d+)?)\b/g, (m, str, colon, num) =>
+    str ? (colon ? `<span class="k">${str}</span>${colon}` : `<span class="s">${str}</span>`) : `<span class="n">${num}</span>`);
+}
+
+function renderFhir() {
+  const b = state.bundle, json = JSON.stringify(b, null, 2);
+  const count = (t) => b.entry.filter((e) => e.resource.resourceType === t).length;
+  const status = b.entry.find((e) => e.resource.resourceType === "DiagnosticReport").resource.status;
+  $("tab-fhir").innerHTML = `
+    <div class="summary">
+      <div class="stat"><b>1</b><small>Patient</small></div>
+      <div class="stat"><b>1</b><small>DiagnosticReport</small></div>
+      <div class="stat"><b>${count("Observation")}</b><small>Observations</small></div>
+      <div class="status-line ${status === "final" ? "final" : "prelim"}">DiagnosticReport.status = ${status}</div>
+    </div>
+    <pre id="json">${highlight(json)}</pre>
+    <div class="actions"><button class="primary" id="dl">Download bundle.json</button>
+      <span class="note">A FHIR R4 transaction Bundle: POST it to any FHIR server's base URL.</span></div>`;
+  if (params.get("show") === "obs") {  // deep link: scroll to the first Observation
+    const line = json.split(String.fromCharCode(10)).findIndex((l) => l.includes('"resourceType": "Observation"'));
+    requestAnimationFrame(() => ($("json").scrollTop = Math.max(0, (line - 3) * 18.6)));
+  }
+  $("dl").onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([json], { type: "application/fhir+json" }));
+    a.download = "bundle.json"; a.click();
+  };
+}
+
+async function renderEval() {
+  try {
+    const e = await api("/eval"), r = e.review;
+    const card = (v, label, cls = "") => `<div class="stat ${cls}"><b>${v}</b><small>${label}</small></div>`;
+    $("tab-eval").innerHTML = `
+      <p style="margin-top:0">${e.reports} synthetic reports · ${e.rows} test results · 3 lab layouts · clean, scanned and faxed images · model <code>${esc(e.model)}</code></p>
+      <h3>Transcription</h3>
+      <div class="grid">${card(e.row_recall + "%", "rows found")}${card(e.row_fully_correct + "%", "rows fully correct")}${card(e.field_accuracy.value + "%", "values exact")}${card(e.loinc_mapping + "%", "LOINC mapped correctly")}</div>
+      <h3>By image quality (rows fully correct)</h3>
+      <div class="grid">${Object.entries(e.by_condition).map(([k, v]) => card(v.fully_correct + "%", `${k} (${v.rows} rows)`)).join("")}</div>
+      <h3>Review safety net</h3>
+      <div class="grid">${card(`${r.planted_caught} / ${r.planted_problems}`, "planted problems caught", "good")}${card(`${r.misreads_caught} / ${r.model_misreads}`, "model misreads caught", r.misreads_caught === r.model_misreads ? "good" : "warn")}${card(r.false_alarm_rate + "%", "false alarms on correct rows")}${card(e.avg_tokens_per_report.toLocaleString(), "tokens per report")}</div>
+      <p class="note">Planted problems: wrong printed flags, tests missing from the catalog, misplaced decimal points and missing dates of birth. Run <code>python -m tests.test_eval</code> to reproduce.</p>`;
+  } catch (err) { $("tab-eval").innerHTML = `<div class="err">${esc(err.message)}</div>`; }
+}
+
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "id": "report-29",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "fax",
+  "patient": {
+    "name": "Priya Delgado",
+    "dob": "1988-01-16",
+    "sex": "M",
+    "mrn": "MRN-301637"
+  },
+  "collected": "2026-04-20",
+  "reported": "2026-04-21",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "C46549455",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "5.95",
+      "unit": "mmol/L",
+      "range": "<5.17",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "1.37",
+      "unit": "mmol/L",
+      "range": ">1.03",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "2.28",
+      "unit": "mmol/L",
+      "range": "<2.59",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "1.80",
+      "unit": "mmol/L",
+      "range": "<1.69",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "0.36",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": "L"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-29.jpg"
+}

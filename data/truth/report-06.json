@@ -1,0 +1,88 @@
+{
+  "id": "report-06",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "clean",
+  "patient": {
+    "name": "Sofia Fischer",
+    "dob": "1950-04-15",
+    "sex": "F",
+    "mrn": "MRN-300418"
+  },
+  "collected": "2026-03-20",
+  "reported": "2026-03-21",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "A80901507",
+  "results": [
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Albumin",
+      "key": "albumin",
+      "value": "3.8",
+      "unit": "g/dL",
+      "range": "3.5-5.0",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT (SGPT)",
+      "key": "alt",
+      "value": "50",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST (SGOT)",
+      "key": "ast",
+      "value": "20",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Bilirubin, Total",
+      "key": "bilirubin",
+      "value": "0.1",
+      "unit": "mg/dL",
+      "range": "0.1-1.2",
+      "flag": ""
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "Hemoglobin A1c",
+      "key": "hba1c",
+      "value": "4.8",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "2.25",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": ""
+    },
+    {
+      "panel": "Additional Tests",
+      "printed_name": "Ferritin",
+      "key": null,
+      "value": "85",
+      "unit": "ng/mL",
+      "range": "30-400",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 6,
+      "reason": "unknown_test"
+    }
+  ],
+  "file": "report-06.png"
+}

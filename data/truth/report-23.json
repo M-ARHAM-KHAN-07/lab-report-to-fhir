@@ -1,0 +1,151 @@
+{
+  "id": "report-23",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "scan",
+  "patient": {
+    "name": "Leila Mensah",
+    "dob": "1977-11-10",
+    "sex": "F",
+    "mrn": "MRN-301319"
+  },
+  "collected": "2026-09-12",
+  "reported": "2026-09-13",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "C14327648",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "13.0",
+      "unit": "10^9/L",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "6.20",
+      "unit": "10^12/L",
+      "range": "4.50-5.90",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "145",
+      "unit": "g/L",
+      "range": "135-175",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "37.8",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "324",
+      "unit": "10^9/L",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "5.8",
+      "unit": "mmol/L",
+      "range": "3.9-5.5",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "13",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "77",
+      "unit": "umol/L",
+      "range": "53-115",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "140",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "4.7",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "96",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "26",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "2.30",
+      "unit": "mmol/L",
+      "range": "2.15-2.57",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "3.55",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 0,
+      "reason": "flag_mismatch"
+    }
+  ],
+  "file": "report-23.jpg"
+}

@@ -1,0 +1,8 @@
+fastapi==0.162.5          # web API framework
+uvicorn==0.54.0           # server that runs FastAPI
+python-multipart==0.0.32  # lets FastAPI accept file uploads
+python-dotenv==1.2.4      # reads settings/API keys from .env
+openai==3.66.0            # client for any OpenAI-compatible LLM API (Groq, OpenAI, Ollama)
+pillow==12.3.0            # image loading/resizing (and generating the synthetic reports)
+pypdfium2==5.15.2         # renders uploaded PDFs to images
+fhir.resources==8.4.0     # tests only: validates the FHIR Bundle against the official models

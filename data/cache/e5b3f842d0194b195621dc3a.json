@@ -1,0 +1,93 @@
+{
+ "patient": {
+  "name": "Lucas Reyes",
+  "dob": "1973-04-17",
+  "sex": "F",
+  "mrn": "MRN-300948"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-08-02",
+  "reported": "2026-08-03",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "GLU",
+   "value": "100",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": "H"
+  },
+  {
+   "name": "BUN",
+   "value": "12",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "CREAT",
+   "value": "0.85",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": null
+  },
+  {
+   "name": "NA",
+   "value": "132",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": "L"
+  },
+  {
+   "name": "K",
+   "value": "5.3",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": "H"
+  },
+  {
+   "name": "CL",
+   "value": "108",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": null
+  },
+  {
+   "name": "CO2",
+   "value": "31",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "H"
+  },
+  {
+   "name": "CA",
+   "value": "11.0",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": "H"
+  },
+  {
+   "name": "TSH",
+   "value": "0.35",
+   "unit": "uIU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": "L"
+  },
+  {
+   "name": "Vitamin B12",
+   "value": "412",
+   "unit": "pg/mL",
+   "reference_range": "200-900",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 10152,
+  "tokens": 2395,
+  "cached": false
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "report-26",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "clean",
+  "patient": {
+    "name": "Noah Delgado",
+    "dob": "1968-06-09",
+    "sex": "F",
+    "mrn": "MRN-301478"
+  },
+  "collected": "2026-08-19",
+  "reported": "2026-08-20",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "C65972695",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "7.0",
+      "unit": "10^9/L",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "4.65",
+      "unit": "10^12/L",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "192",
+      "unit": "g/L",
+      "range": "135-175",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "38.9",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "499",
+      "unit": "10^9/L",
+      "range": "150-400",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Albumin",
+      "key": "albumin",
+      "value": "54",
+      "unit": "g/L",
+      "range": "35-50",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT (SGPT)",
+      "key": "alt",
+      "value": "78",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST (SGOT)",
+      "key": "ast",
+      "value": "9",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": "L"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Bilirubin, Total",
+      "key": "bilirubin",
+      "value": "17",
+      "unit": "umol/L",
+      "range": "2-21",
+      "flag": ""
+    },
+    {
+      "panel": "Additional Tests",
+      "printed_name": "Magnesium",
+      "key": null,
+      "value": "2.1",
+      "unit": "mg/dL",
+      "range": "1.7-2.2",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 9,
+      "reason": "unknown_test"
+    }
+  ],
+  "file": "report-26.png"
+}

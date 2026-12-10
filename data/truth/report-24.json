@@ -1,0 +1,65 @@
+{
+  "id": "report-24",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "fax",
+  "patient": {
+    "name": "Samuel Rivera",
+    "dob": "1990-06-17",
+    "sex": "F",
+    "mrn": "MRN-301372"
+  },
+  "collected": "2026-11-04",
+  "reported": "2026-11-05",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "A21408960",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "137",
+      "unit": "mg/dL",
+      "range": "<200",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "38",
+      "unit": "mg/dL",
+      "range": ">40",
+      "flag": "L"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "84",
+      "unit": "mg/dL",
+      "range": "<100",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "128",
+      "unit": "mg/dL",
+      "range": "<150",
+      "flag": ""
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "Hemoglobin A1c",
+      "key": "hba1c",
+      "value": "5.1",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-24.jpg"
+}

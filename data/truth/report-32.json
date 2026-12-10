@@ -1,0 +1,65 @@
+{
+  "id": "report-32",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "scan",
+  "patient": {
+    "name": "Leila Hughes",
+    "dob": "1992-09-20",
+    "sex": "F",
+    "mrn": "MRN-301796"
+  },
+  "collected": "2026-08-30",
+  "reported": "2026-08-31",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "C36734841",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "4.34",
+      "unit": "mmol/L",
+      "range": "<5.17",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "1.68",
+      "unit": "mmol/L",
+      "range": ">1.03",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "1.66",
+      "unit": "mmol/L",
+      "range": "<2.59",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "1.19",
+      "unit": "mmol/L",
+      "range": "<1.69",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "1.83",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-32.jpg"
+}

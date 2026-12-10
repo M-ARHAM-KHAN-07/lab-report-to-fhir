@@ -1,0 +1,37 @@
+{
+ "patient": {
+  "name": "Priya Kowalski",
+  "dob": "11/29/1951",
+  "sex": "M",
+  "mrn": "MRN-301690"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "05/08/2026",
+  "reported": "05/09/2026",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "Hemoglobin A1c",
+   "value": "5.0",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": null
+  },
+  {
+   "name": "TSH",
+   "value": "0.83",
+   "unit": "uIU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 28397,
+  "tokens": 2243,
+  "cached": false
+ }
+}

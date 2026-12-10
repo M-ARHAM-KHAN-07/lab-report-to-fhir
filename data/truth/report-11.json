@@ -1,0 +1,142 @@
+{
+  "id": "report-11",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "clean",
+  "patient": {
+    "name": "Sofia Kowalski",
+    "dob": null,
+    "sex": "M",
+    "mrn": "MRN-300683"
+  },
+  "collected": "2026-08-05",
+  "reported": "2026-08-06",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "C31671607",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "5.2",
+      "unit": "mmol/L",
+      "range": "3.9-5.5",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "11",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "106",
+      "unit": "umol/L",
+      "range": "53-115",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "137",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "3.2",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "97",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "20",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "2.50",
+      "unit": "mmol/L",
+      "range": "2.15-2.57",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "6.05",
+      "unit": "mmol/L",
+      "range": "<5.17",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "1.22",
+      "unit": "mmol/L",
+      "range": ">1.03",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "2.43",
+      "unit": "mmol/L",
+      "range": "<2.59",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "2.05",
+      "unit": "mmol/L",
+      "range": "<1.69",
+      "flag": "H"
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "Hemoglobin A1c",
+      "key": "hba1c",
+      "value": "4.8",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": null,
+      "reason": "missing_dob"
+    }
+  ],
+  "file": "report-11.png"
+}

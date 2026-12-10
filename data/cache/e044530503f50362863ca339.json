@@ -1,0 +1,86 @@
+{
+ "patient": {
+  "name": "Lucas Nguyen",
+  "dob": "17 May 1971",
+  "sex": "M",
+  "mrn": "MRN-300842"
+ },
+ "report": {
+  "lab": "Cedar Valley Pathology",
+  "collected": "23 Mar 2026",
+  "reported": "24 Mar 2026",
+  "ordering": "Dr. Ileen Park, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "12.9",
+   "unit": "10^9/L",
+   "reference_range": "4.5-11.0",
+   "flag": "H"
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "4.94",
+   "unit": "10^12/L",
+   "reference_range": "4.50-5.90",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "128",
+   "unit": "g/L",
+   "reference_range": "135-175",
+   "flag": "L"
+  },
+  {
+   "name": "Hematocrit",
+   "value": "54.2",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": "H"
+  },
+  {
+   "name": "Platelet Count",
+   "value": "418",
+   "unit": "10^9/L",
+   "reference_range": "150-400",
+   "flag": "H"
+  },
+  {
+   "name": "Cholesterol, Total",
+   "value": "5.61",
+   "unit": "mmol/L",
+   "reference_range": "<5.17",
+   "flag": "II"
+  },
+  {
+   "name": "HDL Cholesterol",
+   "value": "2.20",
+   "unit": "mmol/L",
+   "reference_range": ">1.03",
+   "flag": null
+  },
+  {
+   "name": "LDL Cholesterol (calc)",
+   "value": "2.90",
+   "unit": "mmol/L",
+   "reference_range": "<2.59",
+   "flag": "II"
+  },
+  {
+   "name": "Triglycerides",
+   "value": "1.85",
+   "unit": "mmol/L",
+   "reference_range": "<1.69",
+   "flag": "II"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 26428,
+  "tokens": 2400,
+  "cached": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "patient": {
+  "name": "Omar Larsen",
+  "dob": "1979-11-21",
+  "sex": "F",
+  "mrn": "MRN-300312"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-04-14",
+  "reported": "2026-04-15",
+  "ordering": "Dr. Ana Ruiz, MD"
+ },
+ "results": [
+  {
+   "name": "GLU",
+   "value": "82",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": null
+  },
+  {
+   "name": "BUN",
+   "value": "13",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "CREAT",
+   "value": "1.46",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": "H"
+  },
+  {
+   "name": "NA",
+   "value": "146",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": "H"
+  },
+  {
+   "name": "K",
+   "value": "4.4",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "CL",
+   "value": "106",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": null
+  },
+  {
+   "name": "CO2",
+   "value": "25",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": null
+  },
+  {
+   "name": "CA",
+   "value": "10.4",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": "H"
+  },
+  {
+   "name": "ALB",
+   "value": "5.5",
+   "unit": "g/dL",
+   "reference_range": "3.5-5.0",
+   "flag": "H"
+  },
+  {
+   "name": "ALT",
+   "value": "6",
+   "unit": "U/L",
+   "reference_range": "7-56",
+   "flag": "L"
+  },
+  {
+   "name": "AST",
+   "value": "45",
+   "unit": "U/L",
+   "reference_range": "10-40",
+   "flag": "H"
+  },
+  {
+   "name": "T BILI",
+   "value": "0.1",
+   "unit": "mg/dL",
+   "reference_range": "0.1-1.2",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 1734,
+  "tokens": 2426,
+  "cached": false
+ }
+}

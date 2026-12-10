@@ -1,0 +1,38 @@
+{
+  "id": "report-30",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "clean",
+  "patient": {
+    "name": "Priya Kowalski",
+    "dob": "1951-11-29",
+    "sex": "M",
+    "mrn": "MRN-301690"
+  },
+  "collected": "2026-05-08",
+  "reported": "2026-05-09",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "A24396377",
+  "results": [
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "Hemoglobin A1c",
+      "key": "hba1c",
+      "value": "5.0",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "0.83",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-30.png"
+}

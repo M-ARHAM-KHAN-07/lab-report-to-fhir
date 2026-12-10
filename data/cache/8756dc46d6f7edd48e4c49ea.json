@@ -1,0 +1,58 @@
+{
+ "patient": {
+  "name": "Mateo Haddad",
+  "dob": "1952-05-10",
+  "sex": "F",
+  "mrn": "MRN-302220"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-08-11",
+  "reported": "2026-08-12",
+  "ordering": "Dr. Ana Ruiz, MD"
+ },
+ "results": [
+  {
+   "name": "CHOL",
+   "value": "146",
+   "unit": "mg/dL",
+   "reference_range": "<200",
+   "flag": null
+  },
+  {
+   "name": "HDL-C",
+   "value": "53",
+   "unit": "mg/dL",
+   "reference_range": ">40",
+   "flag": null
+  },
+  {
+   "name": "LDL-C",
+   "value": "109",
+   "unit": "mg/dL",
+   "reference_range": "<100",
+   "flag": "H"
+  },
+  {
+   "name": "TRIG",
+   "value": "160",
+   "unit": "mg/dL",
+   "reference_range": "<150",
+   "flag": "H"
+  },
+  {
+   "name": "HbA1c",
+   "value": "5.4",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 1663,
+  "tokens": 2287,
+  "cached": false
+ }
+}

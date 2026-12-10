@@ -1,0 +1,101 @@
+{
+  "id": "report-14",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "fax",
+  "patient": {
+    "name": "Lucas Nguyen",
+    "dob": "1971-05-17",
+    "sex": "M",
+    "mrn": "MRN-300842"
+  },
+  "collected": "2026-03-23",
+  "reported": "2026-03-24",
+  "ordering": "Dr. Helen Park, MD",
+  "accession": "C43614663",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "12.9",
+      "unit": "10^9/L",
+      "range": "4.5-11.0",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "4.94",
+      "unit": "10^12/L",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "128",
+      "unit": "g/L",
+      "range": "135-175",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "54.2",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": "H"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "418",
+      "unit": "10^9/L",
+      "range": "150-400",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "5.61",
+      "unit": "mmol/L",
+      "range": "<5.17",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "2.20",
+      "unit": "mmol/L",
+      "range": ">1.03",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "2.90",
+      "unit": "mmol/L",
+      "range": "<2.59",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "1.85",
+      "unit": "mmol/L",
+      "range": "<1.69",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-14.jpg"
+}

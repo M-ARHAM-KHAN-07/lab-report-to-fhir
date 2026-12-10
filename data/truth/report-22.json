@@ -1,0 +1,101 @@
+{
+  "id": "report-22",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "scan",
+  "patient": {
+    "name": "Aisha Thompson",
+    "dob": "1997-04-10",
+    "sex": "M",
+    "mrn": "MRN-301266"
+  },
+  "collected": "2026-04-23",
+  "reported": "2026-04-24",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "B83871631",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "GLU",
+      "key": "glucose",
+      "value": "80",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "BUN",
+      "key": "bun",
+      "value": "6",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CREAT",
+      "key": "creatinine",
+      "value": "0.55",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "NA",
+      "key": "sodium",
+      "value": "147",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "K",
+      "key": "potassium",
+      "value": "4.9",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CL",
+      "key": "chloride",
+      "value": "110",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CO2",
+      "key": "co2",
+      "value": "31",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CA",
+      "key": "calcium",
+      "value": "9.0",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": ""
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "HbA1c",
+      "key": "hba1c",
+      "value": "5.8",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-22.jpg"
+}

@@ -1,0 +1,65 @@
+{
+ "patient": {
+  "name": "James Larsen",
+  "dob": "01/22/1975",
+  "sex": "M",
+  "mrn": "MRN-302008"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "04/03/2026",
+  "reported": "04/04/2026",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "Cholesterol, Total",
+   "value": "233",
+   "unit": "mg/dL",
+   "reference_range": "<200",
+   "flag": "H"
+  },
+  {
+   "name": "HDL Cholesterol",
+   "value": "66",
+   "unit": "mg/dL",
+   "reference_range": ">40",
+   "flag": null
+  },
+  {
+   "name": "LDL Cholesterol (calc)",
+   "value": "90",
+   "unit": "mg/dL",
+   "reference_range": "<100",
+   "flag": null
+  },
+  {
+   "name": "Triglycerides",
+   "value": "122",
+   "unit": "mg/dL",
+   "reference_range": "<150",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin A1c",
+   "value": "6.0",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": "H"
+  },
+  {
+   "name": "Uric Acid",
+   "value": "6.2",
+   "unit": "mg/dL",
+   "reference_range": "3.4-7.0",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25978,
+  "tokens": 2319,
+  "cached": false
+ }
+}

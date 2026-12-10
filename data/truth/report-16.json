@@ -1,0 +1,115 @@
+{
+  "id": "report-16",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "clean",
+  "patient": {
+    "name": "Lucas Reyes",
+    "dob": "1973-04-17",
+    "sex": "F",
+    "mrn": "MRN-300948"
+  },
+  "collected": "2026-08-02",
+  "reported": "2026-08-03",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "B63621481",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "GLU",
+      "key": "glucose",
+      "value": "100",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "BUN",
+      "key": "bun",
+      "value": "12",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CREAT",
+      "key": "creatinine",
+      "value": "0.85",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "NA",
+      "key": "sodium",
+      "value": "132",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "K",
+      "key": "potassium",
+      "value": "5.3",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CL",
+      "key": "chloride",
+      "value": "108",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CO2",
+      "key": "co2",
+      "value": "31",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CA",
+      "key": "calcium",
+      "value": "11.0",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "0.35",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": "L"
+    },
+    {
+      "panel": "Additional Tests",
+      "printed_name": "Vitamin B12",
+      "key": null,
+      "value": "412",
+      "unit": "pg/mL",
+      "range": "200-900",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 9,
+      "reason": "unknown_test"
+    }
+  ],
+  "file": "report-16.png"
+}

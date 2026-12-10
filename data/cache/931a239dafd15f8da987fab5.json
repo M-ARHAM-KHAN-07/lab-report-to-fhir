@@ -1,0 +1,93 @@
+{
+ "patient": {
+  "name": "Sofia Larsen",
+  "dob": "08/27/1949",
+  "sex": "F",
+  "mrn": "MRN-300895"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "09/05/2026",
+  "reported": "09/06/2026",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "8.0",
+   "unit": "x10^3/uL",
+   "reference_range": "4.5-11.0",
+   "flag": null
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "5.73",
+   "unit": "x10^6/uL",
+   "reference_range": "4.50-5.90",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "18.1",
+   "unit": "g/dL",
+   "reference_range": "13.5-17.5",
+   "flag": "H"
+  },
+  {
+   "name": "Hematocrit",
+   "value": "54.7",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": "H"
+  },
+  {
+   "name": "Platelet Count",
+   "value": "321",
+   "unit": "x10^3/uL",
+   "reference_range": "150-400",
+   "flag": null
+  },
+  {
+   "name": "Cholesterol, Total",
+   "value": "245",
+   "unit": "mg/dL",
+   "reference_range": "<200",
+   "flag": "H"
+  },
+  {
+   "name": "HDL Cholesterol",
+   "value": "65",
+   "unit": "mg/dL",
+   "reference_range": ">40",
+   "flag": null
+  },
+  {
+   "name": "LDL Cholesterol (calc)",
+   "value": "115",
+   "unit": "mg/dL",
+   "reference_range": "<100",
+   "flag": "H"
+  },
+  {
+   "name": "Triglycerides",
+   "value": "113",
+   "unit": "mg/dL",
+   "reference_range": "<150",
+   "flag": null
+  },
+  {
+   "name": "TSH",
+   "value": "<0.01",
+   "unit": "ulU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": "L"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 27676,
+  "tokens": 2436,
+  "cached": false
+ }
+}

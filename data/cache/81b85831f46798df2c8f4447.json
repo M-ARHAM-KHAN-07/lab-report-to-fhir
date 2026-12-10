@@ -1,0 +1,65 @@
+{
+ "patient": {
+  "name": "Grace Fischer",
+  "dob": "01/22/1953",
+  "sex": "F",
+  "mrn": "MRN-301531"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "10/30/2026",
+  "reported": "10/31/2026",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "4.4",
+   "unit": "L",
+   "reference_range": "x10^3/uL",
+   "flag": "4.5-11.0"
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "4.29",
+   "unit": "L",
+   "reference_range": "x10^6/uL",
+   "flag": "4.50-5.90"
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "16.7",
+   "unit": null,
+   "reference_range": "g/dL",
+   "flag": "13.5-17.5"
+  },
+  {
+   "name": "Hematocrit",
+   "value": "51.8",
+   "unit": null,
+   "reference_range": "%",
+   "flag": "41.0-53.0"
+  },
+  {
+   "name": "Platelet Count",
+   "value": "241",
+   "unit": null,
+   "reference_range": "x10^3/uL",
+   "flag": "150-400"
+  },
+  {
+   "name": "Hemoglobin A1c",
+   "value": "6.4",
+   "unit": "H",
+   "reference_range": "%",
+   "flag": "4.0-5.6"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25861,
+  "tokens": 2349,
+  "cached": false
+ }
+}

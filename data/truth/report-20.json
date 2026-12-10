@@ -1,0 +1,65 @@
+{
+  "id": "report-20",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "clean",
+  "patient": {
+    "name": "Omar Delgado",
+    "dob": "1993-08-22",
+    "sex": "F",
+    "mrn": "MRN-301160"
+  },
+  "collected": "2026-05-12",
+  "reported": "2026-05-13",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "C63453493",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "5.30",
+      "unit": "mmol/L",
+      "range": "<5.17",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "1.42",
+      "unit": "mmol/L",
+      "range": ">1.03",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "2.72",
+      "unit": "mmol/L",
+      "range": "<2.59",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "1.84",
+      "unit": "mmol/L",
+      "range": "<1.69",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "0.77",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-20.png"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "report-40",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "clean",
+  "patient": {
+    "name": "Mateo Haddad",
+    "dob": "1952-05-10",
+    "sex": "F",
+    "mrn": "MRN-302220"
+  },
+  "collected": "2026-08-11",
+  "reported": "2026-08-12",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "B79270678",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "CHOL",
+      "key": "cholesterol",
+      "value": "146",
+      "unit": "mg/dL",
+      "range": "<200",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL-C",
+      "key": "hdl",
+      "value": "53",
+      "unit": "mg/dL",
+      "range": ">40",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL-C",
+      "key": "ldl",
+      "value": "109",
+      "unit": "mg/dL",
+      "range": "<100",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "TRIG",
+      "key": "triglycerides",
+      "value": "160",
+      "unit": "mg/dL",
+      "range": "<150",
+      "flag": "H"
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "HbA1c",
+      "key": "hba1c",
+      "value": "5.4",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": ""
+    }
+  ],
+  "expected_review": [],
+  "file": "report-40.png"
+}

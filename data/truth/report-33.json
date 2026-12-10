@@ -1,0 +1,178 @@
+{
+  "id": "report-33",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "scan",
+  "patient": {
+    "name": "Lucas Okafor",
+    "dob": "1964-08-30",
+    "sex": "M",
+    "mrn": "MRN-301849"
+  },
+  "collected": "2026-05-03",
+  "reported": "2026-05-04",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "A11527375",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "10.3",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "4.90",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "16.0",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "43.2",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "339",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "94",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "7",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "0.57",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": "L"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "141",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "4.1",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "102",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "32",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "8.9",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Albumin",
+      "key": "albumin",
+      "value": "4.4",
+      "unit": "g/dL",
+      "range": "3.5-5.0",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT (SGPT)",
+      "key": "alt",
+      "value": "67",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": "H"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST (SGOT)",
+      "key": "ast",
+      "value": "9",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": "L"
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Bilirubin, Total",
+      "key": "bilirubin",
+      "value": "1.6",
+      "unit": "mg/dL",
+      "range": "0.1-1.2",
+      "flag": "H"
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 11,
+      "reason": "flag_mismatch"
+    }
+  ],
+  "file": "report-33.jpg"
+}

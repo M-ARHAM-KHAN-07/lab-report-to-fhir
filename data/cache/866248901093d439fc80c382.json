@@ -1,0 +1,107 @@
+{
+ "patient": {
+  "name": "Leila Fischer",
+  "dob": null,
+  "sex": "M",
+  "mrn": "MRN-301743"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-09-01",
+  "reported": "2026-09-02",
+  "ordering": "Dr. Helen Park, MD"
+ },
+ "results": [
+  {
+   "name": "GLU",
+   "value": "77",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": null
+  },
+  {
+   "name": "BUN",
+   "value": "16",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "CREAT",
+   "value": "1.10",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": null
+  },
+  {
+   "name": "NA",
+   "value": "139",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": null
+  },
+  {
+   "name": "K",
+   "value": "5.4",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": "H"
+  },
+  {
+   "name": "CL",
+   "value": "99",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": null
+  },
+  {
+   "name": "CO2",
+   "value": "32",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": "H"
+  },
+  {
+   "name": "CA",
+   "value": "10.4",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": "H"
+  },
+  {
+   "name": "CHOL",
+   "value": "227",
+   "unit": "mg/dL",
+   "reference_range": "<200",
+   "flag": "H"
+  },
+  {
+   "name": "HDL-C",
+   "value": "88",
+   "unit": "mg/dL",
+   "reference_range": ">40",
+   "flag": null
+  },
+  {
+   "name": "LDL-C",
+   "value": "95",
+   "unit": "mg/dL",
+   "reference_range": "<100",
+   "flag": null
+  },
+  {
+   "name": "TRIG",
+   "value": "156",
+   "unit": "mg/dL",
+   "reference_range": "<150",
+   "flag": "H"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25322,
+  "tokens": 2415,
+  "cached": false
+ }
+}

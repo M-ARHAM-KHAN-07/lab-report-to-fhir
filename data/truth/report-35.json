@@ -1,0 +1,74 @@
+{
+  "id": "report-35",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "clean",
+  "patient": {
+    "name": "Mateo Haddad",
+    "dob": "1984-06-10",
+    "sex": "F",
+    "mrn": "MRN-301955"
+  },
+  "collected": "2026-07-27",
+  "reported": "2026-07-28",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "C36486755",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "White Blood Cells",
+      "key": "wbc",
+      "value": "8.5",
+      "unit": "10^9/L",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Red Blood Cells",
+      "key": "rbc",
+      "value": "4.74",
+      "unit": "10^12/L",
+      "range": "4.50-5.90",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hemoglobin",
+      "key": "hemoglobin",
+      "value": "151",
+      "unit": "g/L",
+      "range": "135-175",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Hematocrit",
+      "key": "hematocrit",
+      "value": "43.6",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "Platelet Count",
+      "key": "platelets",
+      "value": "471",
+      "unit": "10^9/L",
+      "range": "150-400",
+      "flag": "H"
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "<0.01",
+      "unit": "mIU/L",
+      "range": "0.40-4.00",
+      "flag": "L"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-35.png"
+}

@@ -1,0 +1,44 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "reports": 40,
+  "rows": 355,
+  "row_recall": 100.0,
+  "extra_rows": 0,
+  "row_fully_correct": 95.2,
+  "field_accuracy": {
+    "value": 99.2,
+    "unit": 97.2,
+    "range": 98.0,
+    "flag": 97.7
+  },
+  "header_accuracy": {
+    "name": 100.0,
+    "dob": 100.0,
+    "mrn": 100.0,
+    "collected": 100.0
+  },
+  "loinc_mapping": 100.0,
+  "by_condition": {
+    "clean": {
+      "rows": 128,
+      "fully_correct": 96.1
+    },
+    "fax": {
+      "rows": 84,
+      "fully_correct": 95.2
+    },
+    "scan": {
+      "rows": 143,
+      "fully_correct": 94.4
+    }
+  },
+  "review": {
+    "planted_problems": 13,
+    "planted_caught": 12,
+    "model_misreads": 16,
+    "misreads_caught": 16,
+    "false_alarm_rate": 0.0
+  },
+  "avg_ms_per_report_incl_rate_limit_waits": 24587,
+  "avg_tokens_per_report": 2386
+}

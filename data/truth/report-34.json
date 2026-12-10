@@ -1,0 +1,137 @@
+{
+  "id": "report-34",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "fax",
+  "patient": {
+    "name": "Mateo Hughes",
+    "dob": "1984-09-09",
+    "sex": "M",
+    "mrn": "MRN-301902"
+  },
+  "collected": "2026-08-22",
+  "reported": "2026-08-23",
+  "ordering": "Dr. Kevin Osei, MD",
+  "accession": "B25238985",
+  "results": [
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "WBC",
+      "key": "wbc",
+      "value": "8.0",
+      "unit": "x10^3/uL",
+      "range": "4.5-11.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "RBC",
+      "key": "rbc",
+      "value": "4.39",
+      "unit": "x10^6/uL",
+      "range": "4.50-5.90",
+      "flag": "L"
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "HGB",
+      "key": "hemoglobin",
+      "value": "15.7",
+      "unit": "g/dL",
+      "range": "13.5-17.5",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "HCT",
+      "key": "hematocrit",
+      "value": "43.1",
+      "unit": "%",
+      "range": "41.0-53.0",
+      "flag": ""
+    },
+    {
+      "panel": "Complete Blood Count",
+      "printed_name": "PLT",
+      "key": "platelets",
+      "value": "491",
+      "unit": "x10^3/uL",
+      "range": "150-400",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "GLU",
+      "key": "glucose",
+      "value": "79",
+      "unit": "mg/dL",
+      "range": "70-99",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "BUN",
+      "key": "bun",
+      "value": "26",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CREAT",
+      "key": "creatinine",
+      "value": "1.51",
+      "unit": "mg/dL",
+      "range": "0.60-1.30",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "NA",
+      "key": "sodium",
+      "value": "139",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "K",
+      "key": "potassium",
+      "value": "4.9",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CL",
+      "key": "chloride",
+      "value": "100",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CO2",
+      "key": "co2",
+      "value": "24",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "CA",
+      "key": "calcium",
+      "value": "8.1",
+      "unit": "mg/dL",
+      "range": "8.6-10.3",
+      "flag": "L"
+    }
+  ],
+  "expected_review": [],
+  "file": "report-34.jpg"
+}

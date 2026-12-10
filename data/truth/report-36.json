@@ -1,0 +1,79 @@
+{
+  "id": "report-36",
+  "template": "A",
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "condition": "clean",
+  "patient": {
+    "name": "James Larsen",
+    "dob": "1975-01-22",
+    "sex": "M",
+    "mrn": "MRN-302008"
+  },
+  "collected": "2026-04-03",
+  "reported": "2026-04-04",
+  "ordering": "Dr. Marcus Bell, DO",
+  "accession": "A15598567",
+  "results": [
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Cholesterol, Total",
+      "key": "cholesterol",
+      "value": "233",
+      "unit": "mg/dL",
+      "range": "<200",
+      "flag": "H"
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "HDL Cholesterol",
+      "key": "hdl",
+      "value": "66",
+      "unit": "mg/dL",
+      "range": ">40",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "LDL Cholesterol (calc)",
+      "key": "ldl",
+      "value": "90",
+      "unit": "mg/dL",
+      "range": "<100",
+      "flag": ""
+    },
+    {
+      "panel": "Lipid Panel",
+      "printed_name": "Triglycerides",
+      "key": "triglycerides",
+      "value": "122",
+      "unit": "mg/dL",
+      "range": "<150",
+      "flag": ""
+    },
+    {
+      "panel": "Hemoglobin A1c",
+      "printed_name": "Hemoglobin A1c",
+      "key": "hba1c",
+      "value": "6.0",
+      "unit": "%",
+      "range": "4.0-5.6",
+      "flag": "H"
+    },
+    {
+      "panel": "Additional Tests",
+      "printed_name": "Uric Acid",
+      "key": null,
+      "value": "6.2",
+      "unit": "mg/dL",
+      "range": "3.4-7.0",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 5,
+      "reason": "unknown_test"
+    }
+  ],
+  "file": "report-36.png"
+}

@@ -1,0 +1,58 @@
+{
+ "patient": {
+  "name": "Samuel Rivera",
+  "dob": "06/17/1990",
+  "sex": "F",
+  "mrn": "MRN-301372"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "11/04/2026",
+  "reported": "11/05/2026",
+  "ordering": "Dr. Kevin Osei, MD"
+ },
+ "results": [
+  {
+   "name": "Cholesterol, Total",
+   "value": "137",
+   "unit": "mg/dL",
+   "reference_range": "<200",
+   "flag": null
+  },
+  {
+   "name": "HDL Cholesterol",
+   "value": "38",
+   "unit": "L",
+   "reference_range": "mg/dL",
+   "flag": ">40"
+  },
+  {
+   "name": "LDL Cholesterol (calc)",
+   "value": "84",
+   "unit": "mg/dL",
+   "reference_range": "<100",
+   "flag": null
+  },
+  {
+   "name": "Triglycerides",
+   "value": "128",
+   "unit": "mg/dL",
+   "reference_range": "<150",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin A1c",
+   "value": "5.1",
+   "unit": "%",
+   "reference_range": "4.0-5.6",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 26157,
+  "tokens": 2300,
+  "cached": false
+ }
+}

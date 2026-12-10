@@ -1,0 +1,133 @@
+{
+  "id": "report-08",
+  "template": "C",
+  "lab": "Cedar Valley Pathology",
+  "condition": "scan",
+  "patient": {
+    "name": "Maria Rivera",
+    "dob": "1979-11-25",
+    "sex": "M",
+    "mrn": "MRN-300524"
+  },
+  "collected": "2026-09-05",
+  "reported": "2026-09-06",
+  "ordering": "Dr. Ana Ruiz, MD",
+  "accession": "C21643368",
+  "results": [
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Glucose, Fasting",
+      "key": "glucose",
+      "value": "5.3",
+      "unit": "mmol/L",
+      "range": "3.9-5.5",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Urea Nitrogen (BUN)",
+      "key": "bun",
+      "value": "18",
+      "unit": "mg/dL",
+      "range": "7-20",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Creatinine",
+      "key": "creatinine",
+      "value": "106",
+      "unit": "umol/L",
+      "range": "53-115",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Sodium",
+      "key": "sodium",
+      "value": "138",
+      "unit": "mmol/L",
+      "range": "135-145",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Potassium",
+      "key": "potassium",
+      "value": "53",
+      "unit": "mmol/L",
+      "range": "3.5-5.1",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Chloride",
+      "key": "chloride",
+      "value": "110",
+      "unit": "mmol/L",
+      "range": "98-107",
+      "flag": "H"
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Carbon Dioxide, Total",
+      "key": "co2",
+      "value": "27",
+      "unit": "mmol/L",
+      "range": "22-29",
+      "flag": ""
+    },
+    {
+      "panel": "Basic Metabolic Panel",
+      "printed_name": "Calcium",
+      "key": "calcium",
+      "value": "2.42",
+      "unit": "mmol/L",
+      "range": "2.15-2.57",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Albumin",
+      "key": "albumin",
+      "value": "38",
+      "unit": "g/L",
+      "range": "35-50",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT (SGPT)",
+      "key": "alt",
+      "value": "48",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST (SGOT)",
+      "key": "ast",
+      "value": "31",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "Bilirubin, Total",
+      "key": "bilirubin",
+      "value": "7",
+      "unit": "umol/L",
+      "range": "2-21",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 4,
+      "reason": "implausible"
+    }
+  ],
+  "file": "report-08.jpg"
+}

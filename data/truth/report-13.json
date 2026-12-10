@@ -1,0 +1,70 @@
+{
+  "id": "report-13",
+  "template": "B",
+  "lab": "Northgate Clinical Labs",
+  "condition": "scan",
+  "patient": {
+    "name": "Daniel Kowalski",
+    "dob": "1972-05-24",
+    "sex": "F",
+    "mrn": "MRN-300789"
+  },
+  "collected": "2026-03-12",
+  "reported": "2026-03-13",
+  "ordering": "Dr. Helen Park, MD",
+  "accession": "B95153029",
+  "results": [
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALB",
+      "key": "albumin",
+      "value": "4.3",
+      "unit": "g/dL",
+      "range": "3.5-5.0",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "ALT",
+      "key": "alt",
+      "value": "31",
+      "unit": "U/L",
+      "range": "7-56",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "AST",
+      "key": "ast",
+      "value": "45",
+      "unit": "U/L",
+      "range": "10-40",
+      "flag": ""
+    },
+    {
+      "panel": "Hepatic Function Panel",
+      "printed_name": "T BILI",
+      "key": "bilirubin",
+      "value": "0.4",
+      "unit": "mg/dL",
+      "range": "0.1-1.2",
+      "flag": ""
+    },
+    {
+      "panel": "Thyroid Stimulating Hormone",
+      "printed_name": "TSH",
+      "key": "tsh",
+      "value": "1.53",
+      "unit": "uIU/mL",
+      "range": "0.40-4.00",
+      "flag": ""
+    }
+  ],
+  "expected_review": [
+    {
+      "row": 2,
+      "reason": "flag_mismatch"
+    }
+  ],
+  "file": "report-13.jpg"
+}

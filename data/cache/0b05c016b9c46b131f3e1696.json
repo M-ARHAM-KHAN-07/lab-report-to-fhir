@@ -1,0 +1,114 @@
+{
+ "patient": {
+  "name": "Maria Brennan",
+  "dob": "12/31/1998",
+  "sex": "F",
+  "mrn": "MRN-301054"
+ },
+ "report": {
+  "lab": "RIVERSIDE DIAGNOSTICS",
+  "collected": "10/01/2026",
+  "reported": "10/02/2026",
+  "ordering": "Dr. Ana Ruiz, MD"
+ },
+ "results": [
+  {
+   "name": "White Blood Cells",
+   "value": "10.1",
+   "unit": "x10^3/uL",
+   "reference_range": "4.5-11.0",
+   "flag": null
+  },
+  {
+   "name": "Red Blood Cells",
+   "value": "5.15",
+   "unit": "x10^6/uL",
+   "reference_range": "4.50-5.90",
+   "flag": null
+  },
+  {
+   "name": "Hemoglobin",
+   "value": "133",
+   "unit": "g/dL",
+   "reference_range": "13.5-17.5",
+   "flag": "H"
+  },
+  {
+   "name": "Hematocrit",
+   "value": "44.5",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": null
+  },
+  {
+   "name": "Platelet Count",
+   "value": "464",
+   "unit": "x10^3/uL",
+   "reference_range": "150-400",
+   "flag": "H"
+  },
+  {
+   "name": "Glucose, Fasting",
+   "value": "62",
+   "unit": "mg/dL",
+   "reference_range": "70-99",
+   "flag": "L"
+  },
+  {
+   "name": "Urea Nitrogen (BUN)",
+   "value": "9",
+   "unit": "mg/dL",
+   "reference_range": "7-20",
+   "flag": null
+  },
+  {
+   "name": "Creatinine",
+   "value": "1.09",
+   "unit": "mg/dL",
+   "reference_range": "0.60-1.30",
+   "flag": null
+  },
+  {
+   "name": "Sodium",
+   "value": "142",
+   "unit": "mmol/L",
+   "reference_range": "135-145",
+   "flag": null
+  },
+  {
+   "name": "Potassium",
+   "value": "4.0",
+   "unit": "mmol/L",
+   "reference_range": "3.5-5.1",
+   "flag": null
+  },
+  {
+   "name": "Chloride",
+   "value": "101",
+   "unit": "mmol/L",
+   "reference_range": "98-107",
+   "flag": null
+  },
+  {
+   "name": "Carbon Dioxide, Total",
+   "value": "25",
+   "unit": "mmol/L",
+   "reference_range": "22-29",
+   "flag": null
+  },
+  {
+   "name": "Calcium",
+   "value": "8.9",
+   "unit": "mg/dL",
+   "reference_range": "8.6-10.3",
+   "flag": null
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 24158,
+  "tokens": 2503,
+  "cached": false
+ }
+}

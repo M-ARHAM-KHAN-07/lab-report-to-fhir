@@ -1,0 +1,65 @@
+{
+ "patient": {
+  "name": "Mateo Sharma",
+  "dob": "1981-12-19",
+  "sex": "M",
+  "mrn": "MRN-301584"
+ },
+ "report": {
+  "lab": "Northgate Clinical Labs",
+  "collected": "2026-10-02",
+  "reported": "2026-10-03",
+  "ordering": "Dr. Marcus Bell, DO"
+ },
+ "results": [
+  {
+   "name": "WBC",
+   "value": "4.3",
+   "unit": "x10^3/uL",
+   "reference_range": "4.5-11.0",
+   "flag": "L"
+  },
+  {
+   "name": "RBC",
+   "value": "5.63",
+   "unit": "x10^6/uL",
+   "reference_range": "4.50-5.90",
+   "flag": null
+  },
+  {
+   "name": "HGB",
+   "value": "163",
+   "unit": "g/dL",
+   "reference_range": "13.5-17.5",
+   "flag": "H"
+  },
+  {
+   "name": "HCT",
+   "value": "49.6",
+   "unit": "%",
+   "reference_range": "41.0-53.0",
+   "flag": null
+  },
+  {
+   "name": "PLT",
+   "value": "503",
+   "unit": "x10^3/uL",
+   "reference_range": "150-400",
+   "flag": "H"
+  },
+  {
+   "name": "TSH",
+   "value": "0.35",
+   "unit": "uIU/mL",
+   "reference_range": "0.40-4.00",
+   "flag": "L"
+  }
+ ],
+ "metrics": {
+  "model": "qwen/qwen3.8-27b",
+  "pages": 1,
+  "ms": 25716,
+  "tokens": 2339,
+  "cached": false
+ }
+}
